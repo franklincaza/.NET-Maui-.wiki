@@ -1,6 +1,6 @@
-**# Navegación:**
+# Navegación:
 
-**### Menu hamburguesa:**
+## Menu hamburguesa:
 Cambiamos  **“Shell. FlyoutBehavior="Flyout">”** y dara aspecto de menu de hamburguesa:
 ```
 <? xml version="1.0" encoding="UTF-8" ?>
@@ -18,10 +18,23 @@ Route="MainPage" />
 
 </Shell>
 ```
-________________________________________________________________________________
 
-**# Agregar paginas :**
-1.	Crea una carpeta  llamada ** Wiews**  
-2.	Dentro de la carpeta ** Wiews** guardar una nueva pagina  ** .NET MAUI ContentPage (XAML)** y nómbralo como “AboutPage.xaml”.
-3.	Pasamos el 
+
+## Agregar paginas :
+1.Crea una carpeta  llamada **Views** 
+
+2.Dentro de la carpeta **Views**  guardar una nueva pagina   **.NET MAUI ContentPage (XAML**) y nómbralo como “AboutPage.xaml”.
+
+3.Analiza la linea 7 , de la imagen  donde agregamos la carpera
+
+4.En la desde la linea 10 a la 18 se veran reflejados la navegacion , como debe estar escrito.
+      
+
+
+![image](https://github.com/user-attachments/assets/84d3ba12-44c1-422a-84e9-7bece35c877d)
+
+Luego tendríamos que hacer un par de cambios con las carpetas en el codigo , pero te dejo el codigo ejemplo comentando para que sepas que cambios hacers 
+
+
+
 
