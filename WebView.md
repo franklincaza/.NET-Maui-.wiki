@@ -60,3 +60,29 @@ namespace _Sulfonet
 ### En caso de que no funcione mira este video 👍 
 
 https://www.youtube.com/watch?v=SMu-DVQTu_4
+
+
+### Ajustes para iOS
+Permitir cargas HTTP en Info.plist: Agrega la siguiente configuración a Platforms/iOS/Info.plist para habilitar el acceso a recursos HTTP:
+xml
+Copiar código
+
+
+```
+<uses-permission android:name="android.permission.INTERNET" />
+```
+
+```
+<key>NSAppTransportSecurity</key>
+<dict>
+    <key>NSAllowsArbitraryLoads</key>
+    <true/>
+</dict>
+
+```
+Ajustes para iOS
+Permitir cargas HTTP en Info.plist: Agrega la siguiente configuración a Platforms/iOS/Info.plist para habilitar el acceso a recursos HTTP:
+xml
+Copiar código
+
+
